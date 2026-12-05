@@ -15,11 +15,6 @@
 - 攻击节奏（起手、窗口、段数、期望修正）
 - 装备与拐、逐次事件轴、周期 DPS
 
-## 部署
-1. 新建 GitHub 仓库（Public）。
-2. 上传本目录全部内容，保持 `index.html` 在根目录、`assets/` 目录结构不变。
-3. Settings → Pages → Source: Deploy from a branch → `main` / `(root)` → Save。
-4. 约 1 分钟后访问 `https://<用户名>.github.io/<仓库名>/`。
 
 ## 注意
-本目录内容来自第三方打包的程序（作者：莱茵生命 / rhine-life_2），公开托管等于再分发，请自行判断授权与风险。
+本目录内容来自第三方打包的程序（作者：莱茵生命 / rhine-life_2），公开托管等于再分发.
